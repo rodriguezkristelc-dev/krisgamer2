@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Arcade Gatito Gamer</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  text-align: center;
+  background: linear-gradient(to right, #a1c4fd, #fbc2eb);
+}
+
+/* 🏠 PANTALLA INICIO */
+#inicio {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.titulo {
+  font-size: 40px;
+  color: #ff4da6;
+}
+
+.subtitulo {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.gatito {
+  font-size: 60px;
+}
+
+/* ❤️ corazón animado */
+.corazon {
+  font-size: 40px;
+  animation: latir 1s infinite;
+}
+
+@keyframes latir {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}
+
+button {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 15px;
+  border: none;
+  background: #ff99cc;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* 🎮 MENU */
+#menu {
+  display: none;
+  padding: 20px;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.menu button {
+  width: 220px;
+  margin: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🏠 INICIO -->
+<div id="inicio">
+  <div class="subtitulo">✨ Studio Pixel ✨</div>
+  <div class="gatito">🐱</div>
+  <div class="titulo">Arcade Gatito Gamer</div>
+  <div class="corazon">💖</div>
+
+  <button onclick="entrar()">🎮 Entrar</button>
+</div>
+
+<!-- 🎮 MENU -->
+<div id="menu">
+
+<h1>🎮 Arcade Kawaii 🐱</h1>
+
+<div class="menu">
+
+<button onclick="ir('https://genuine-rabanadas-6a3fc6.netlify.app')">🎂 Encuentra el pastel</button>
+
+<button onclick="ir('https://coruscating-bublanina-2cb46f.netlify.app')">🐱 ¿Qué gatito eres?</button>
+
+<button onclick="ir('https://roaring-muffin-37828b.netlify.app')">🏃 Gatito Runner</button>
+
+<button onclick="ir('https://famous-conkies-c46f4d.netlify.app')">🔢 Adivina el número</button>
+
+<button onclick="ir('https://marvelous-flan-ae6835.netlify.app')">💣 No toques la bomba</button>
+
+<button onclick="ir('https://deft-phoenix-89a85d.netlify.app')">🍳 Pixel Chef</button>
+
+<button onclick="ir('https://stirring-cupcake-bd80ae.netlify.app')">🧠 Juego de memoria</button>
+
+<button onclick="ir('https://delicate-gumption-d977d3.netlify.app')">🎨 Pixel Artist</button>
+
+<button onclick="ir('https://rococo-platypus-ac3024.netlify.app')">📖 Historia</button>
+
+<button onclick="ir('https://rodriguezkristelc-dev.github.io/kris.game/')">🎨 Dibujo Kawaii</button>
+
+<button onclick="ir('https://rodriguezkristelc-dev.github.io/krisgame2/')">🧪 Laboratorio</button>
+
+</div>
+
+</div>
+
+<script>
+function entrar() {
+  document.getElementById("inicio").style.display = "none";
+  document.getElementById("menu").style.display = "block";
+}
+
+function ir(link) {
+  window.location.href = link;
+}
+</script>
+
+</body>
+</html>
